@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "cuando-baja-el-ruido",
+    "title": "Cuando baja el ruido",
+    "cat": "Ilustraciones",
+    "sub": "Ilustración editorial · Concepto",
+    "desc": "Una exploración del paisaje nocturno, la pausa y los pequeños detalles que aparecen al mirar con calma.",
+    "parts": [
+      "Idea|Un recorrido visual entre la ciudad y un paisaje imaginado.",
+      "Proceso|Espacio para bocetos, composición y exploración de color.",
+      "Obra final|La ilustración completa y sus detalles se incorporarán aquí."
+    ],
+    "color": "#253d37",
+    "cover": "night.svg"
+  },
+  {
+    "slug": "personajes-con-otra-mirada",
+    "title": "Personajes con otra mirada",
+    "cat": "Ilustraciones",
+    "sub": "Personajes · Concepto",
+    "desc": "Un personaje de formas simples, expresivo y construido a partir de una paleta cálida con un acento azul.",
+    "parts": [
+      "Personaje|Exploración de silueta, personalidad y expresión.",
+      "Bocetos|Aquí podrás incorporar estudios y variantes.",
+      "Aplicaciones|Un espacio para mostrar la pieza final en distintos formatos."
+    ],
+    "color": "#ecd8b8",
+    "cover": "illustration.svg"
+  },
+  {
+    "slug": "make-it-move",
+    "title": "Make it move",
+    "cat": "Key visuals",
+    "sub": "Dirección visual · Concepto",
+    "desc": "Una identidad de campaña construida con tipografía protagonista, contrastes y formas en movimiento.",
+    "parts": [
+      "Concepto|Energía y movimiento como punto de partida visual.",
+      "Sistema|Paleta, tipografía, formas y jerarquías de comunicación.",
+      "Adaptaciones|Espacio para mostrar afiches, formatos digitales y aplicaciones."
+    ],
+    "color": "#db4832",
+    "cover": "kv.svg"
+  },
+  {
+    "slug": "flora",
+    "title": "Flora / Punto de encuentro",
+    "cat": "Material POP",
+    "sub": "Exhibición comercial · Concepto",
+    "desc": "Un exhibidor de muestra pensado para ordenar productos y dar presencia a una identidad visual en el punto de venta.",
+    "parts": [
+      "Necesidad|Presentar una familia de productos de manera clara.",
+      "Piezas|Exhibidor, cabecera, repisas y gráfica de comunicación.",
+      "Producción|Aquí podrás añadir medidas, materialidad y detalles constructivos."
+    ],
+    "color": "#e9e8e0",
+    "cover": "pop.svg"
+  },
+  {
+    "slug": "otra-orbita",
+    "title": "Otra órbita",
+    "cat": "Stands BTL",
+    "sub": "Activación de marca · Concepto",
+    "desc": "Una propuesta de activación que usa volúmenes limpios y un acceso de color para construir un espacio reconocible.",
+    "parts": [
+      "Experiencia|Invitar a entrar, descubrir y participar.",
+      "Recorrido|Acceso, punto de interacción y módulo central.",
+      "Desglose|Espacio para renders, planos y documentación del proyecto."
+    ],
+    "color": "#c9d8e1",
+    "cover": "stand2.svg"
+  }
+]

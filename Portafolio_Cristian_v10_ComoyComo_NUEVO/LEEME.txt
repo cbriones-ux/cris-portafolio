@@ -1,5 +1,12 @@
-Portafolio Cristian Briones — v10 ComoyComo
+Cristian Briones — Diseño e ilustración
 
-1. Descomprime el ZIP.
-2. Abre index.html con Google Chrome.
-3. Para GitHub/Vercel, sube index.html a la raíz del repositorio.
+La portada y cada proyecto tienen una página independiente. Para probar en local,
+abre una terminal en esta carpeta y ejecuta el siguiente comando.
+
+python3 -m http.server 8080
+
+Abre http://localhost:8080/ en tu navegador.
+
+Las imágenes, la firma y los videos están en assets. El diseño está en
+estilos.css y la interacción en sitio.js. Vercel sirve esta carpeta directamente.
+Las plantillas están en la carpeta fuente de la raíz del repositorio.
